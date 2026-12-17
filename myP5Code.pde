@@ -11,7 +11,10 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
+  //Body
+  ellipse(200,190,120,250)
   
+
 
   
 
