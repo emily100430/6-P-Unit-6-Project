@@ -12,7 +12,28 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   //Body
-  ellipse(200,190,120,250)
+  fill(21,117,56);
+  ellipse(200,190,140,260);
+  //eye 
+  fill(238,240,194);
+  ellipse(200,150,90,100);
+  //pupil
+  fill(252,9,5);
+  ellipse( 200,150,40,60 );
+  
+  //arms 
+  line(270,207,311,177);
+  line(129,204,89,169);
+  //legs
+  line(172,310,162,349);
+  line(231,308,247,347);
+  //antenna
+   line(147,26,174,67)
+   line(216,63,239,29)
+  //money 
+  fill(55,163,91);
+  rect(4,120,100,100);
+
   
 
 
